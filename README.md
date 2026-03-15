@@ -1,2 +1,11 @@
-# Business-desktop-app-
-Desktop application for Meesho/Flipkart sellers to manage orders, invoices, payments and returns.
+Business Desktop App
+
+This application helps Meesho/Flipkart sellers manage:
+- Orders
+- Invoices
+- Payments
+- Returns
+
+Technology Used:
+- C#
+- SQLite
